@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for fleet management platforms, vehicle telematics, GPS tracking systems, ELD compliance engines, and route optimization protocols.
 
 Fleet management software and telematics systems enable transportation operators to track vehicle locations in real time, automate preventative maintenance schedules, monitor driver safety metrics, and comply with regulatory mandates like Electronic Logging Devices (ELD). This list is intended for logistics engineers, fleet dispatchers, IoT developers, and transport operations managers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -64,10 +64,10 @@ Libraries, hardware interfaces, and decoding tools for reading vehicle computer 
 
 ## Related Awesome Lists
 
-- [Awesome GIS](https://github.com/brandonhimpfen/awesome-gis) — Geographic information systems tools, spatial processing libraries, and geospatial datasets.
-- [Awesome Supply Chain Tech](https://github.com/brandonhimpfen/awesome-supply-chain-tech) — Logistics platforms, warehouse management software, and supply chain tracking engines.
-- [Awesome OpenStreetMap](https://github.com/brandonhimpfen/awesome-openstreetmap) — Mapping tools, routing APIs, and spatial data extractors using OpenStreetMap data.
-- [Awesome IoT](https://github.com/brandonhimpfen/awesome-iot) — Internet of Things hardware blueprints, MQTT brokers, and embedded communication libraries.
+- [Awesome GIS](https://github.com/awelist/awesome-gis) — Geographic information systems tools, spatial processing libraries, and geospatial datasets.
+- [Awesome Supply Chain Tech](https://github.com/awelist/awesome-supply-chain-tech) — Logistics platforms, warehouse management software, and supply chain tracking engines.
+- [Awesome OpenStreetMap](https://github.com/awelist/awesome-openstreetmap) — Mapping tools, routing APIs, and spatial data extractors using OpenStreetMap data.
+- [Awesome IoT](https://github.com/awelist/awesome-iot) — Internet of Things hardware blueprints, MQTT brokers, and embedded communication libraries.
 
 ## Contribute
 
